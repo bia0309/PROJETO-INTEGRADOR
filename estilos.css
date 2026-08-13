@@ -8,7 +8,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgb(233, 54, 137);
+    background-color: hotpink;
 }
 
 .cartao {
@@ -33,4 +33,9 @@ main {
 
 h1{
     color:antiquewhite;
+}
+
+footer {
+    background-color: hotpink;
+    padding: 15px 25px;
 }
